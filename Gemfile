@@ -6,7 +6,7 @@ gem "rails", "~> 8.0.3"
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
-gem 'bootstrap-sass', '3.3.7'
+gem 'bootstrap-sass', '3.4.1'
 gem 'sprockets-rails', '>= 3.3.3'
 
 gem 'sassc'
